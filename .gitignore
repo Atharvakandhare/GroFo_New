@@ -1,0 +1,58 @@
+# Dependencies
+**/node_modules/
+**/bower_components/
+
+# Expo
+**/.expo/
+**/dist/
+**/web-build/
+**/expo-env.d.ts
+
+# Virtual Environments (Python)
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Python caching
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Native / IDE builds
+**/.kotlin/
+**/*.orig.*
+**/*.jks
+**/*.p8
+**/*.p12
+**/*.key
+**/*.mobileprovision
+**/.metro-health-check*
+**/.idea/
+**/.vscode/
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env*.local
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# Backup files
+**/.git_backup/
+**/_git_backup/
+
+# Firebase Admin SDK Credentials
+**/*adminsdk*.json
+**/gofro-ec850-firebase-adminsdk-fbsvc-*.json

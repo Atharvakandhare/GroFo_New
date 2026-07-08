@@ -1,0 +1,64 @@
+{
+    "indian food": [
+        "https://images.unsplash.com/photo-1542367592-8849eb950fd8?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1589187151032-573a21624cce?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1517244681291-73905c317540?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1546833998-877b370a6576?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1601050690597-df056fb4ce7a?auto=format&fit=crop&w=800"
+    ],
+    "paneer": [
+        "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1701579231378-3726490a407b?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1690401767645-595de0e0e5f8?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1551881192-002e02ad3d87?auto=format&fit=crop&w=800"
+    ],
+    "naan": [
+        "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1655979284091-eea0e93405ee?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1640625314547-aee9a7696589?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1690915475862-336b65f571a3?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1678527051201-db85050003d9?auto=format&fit=crop&w=800"
+    ],
+    "biryani": [
+        "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1705174299330-939dd03cc864?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1697155406055-2db32d47ca07?auto=format&fit=crop&w=800"
+    ],
+    "dal makhani": [
+        "https://images.unsplash.com/photo-1708782340380-536df8cf6784?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1655785382092-4829c8d9c11a?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1668236534990-73c4ed23043c?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1626500154744-e4b394ffea16?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1736680056444-02b10f16a245?auto=format&fit=crop&w=800"
+    ],
+    "samosa": [
+        "https://images.unsplash.com/photo-1601050690597-df056f70950?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1732519970445-8f2d6998961f?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1666190091090-1d312a4b04c2?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1622715395488-71045e2a4990?auto=format&fit=crop&w=800"
+    ],
+    "gulab jamun": [
+        "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1593701461250-d7b22dfd3a77?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1616429266392-63ba6f1570a1?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1617013451942-441bbba35a5e?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1646578515903-67873a5398f9?auto=format&fit=crop&w=800"
+    ],
+    "pizza": [
+        "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1574128027653-adb0183a68d0?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800"
+    ],
+    "burger": [
+        "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800"
+    ],
+    "generic": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800",
+        "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800"
+    ]
+}
